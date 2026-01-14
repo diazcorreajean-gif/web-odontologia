@@ -3,58 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nombre del Restaurante | Sabor Único en Zipaquirá</title>
+    <title>Consultorio Odontológico | Especialistas en Sonrisas</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header class="navbar">
-        <div class="logo">RESTAURANTE<span>ZIPA</span></div>
+    <div class="top-bar">
+        <span>📍 Zipaquirá, Cundinamarca</span>
+        <span>📞 Llamanos: 318 000 0000</span>
+    </div>
+
+    <header>
         <nav>
-            <ul class="nav-links">
+            <div class="logo">CLÍNICA<span>DENTAL</span></div>
+            <ul>
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#menu">Nuestro Menú</a></li>
-                <li><a href="#conocenos">Conócenos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto" class="btn-cita">Agendar Consulta</a></li>
             </ul>
         </nav>
     </header>
 
     <section id="inicio" class="hero">
-        <div class="hero-content">
-            <h1>ExpeJEANENANEJA</h1>
-            <p>Descubre los sabores que definen nuestra tierra.</p>
-            <a href="#menu" class="btn-primary">Ver Menú Completo</a>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Sonrisas Saludables, <br><span>Vidas Felices</span></h1>
+                <p>Descubre el cuidado dental que transforma. Experimenta técnicas modernas para lograr resultados excepcionales.</p>
+                <div class="hero-btns">
+                    <a href="#especialidades" class="btn-primary">Conoce más</a>
+                    <a href="#contacto" class="btn-secondary">Agenda tu Valoración</a>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section id="menu" class="menu-preview">
-        <h2 class="section-title">Platos Destacados</h2>
-        <div class="grid-menu">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500" alt="Plato">
-                <div class="card-info">
-                    <h3>Nombre del Plato</h3>
-                    <p>Descripción breve de ingredientes locales y sabor.</p>
-                    <span class="price">$35.000</span>
-                </div>
+    <section class="features">
+        <div class="feature-item">
+            <h3>Odontología Avanzada</h3>
+            <p>Técnicas modernas y precisas.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Equipos de Alta Calidad</h3>
+            <p>Seguridad en cada tratamiento.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Ambiente Acogedor</h3>
+            <p>Diseñado para tu comodidad.</p>
+        </div>
+    </section>
+
+    <section id="especialidades" class="services">
+        <h2>Nuestras Especialidades</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="icon">🦷</div>
+                <h3>Ortodoncia</h3>
+                <p>Prevención y corrección de irregularidades dentales y faciales.</p>
             </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500" alt="Pizza">
-                <div class="card-info">
-                    <h3>Especialidad Casa</h3>
-                    <p>Elaborado con procesos artesanales y mucho amor.</p>
-                    <span class="price">$42.000</span>
-                </div>
+            <div class="service-card">
+                <div class="icon">✨</div>
+                <h3>Diseño de Sonrisa</h3>
+                <p>Mejora tu imagen con una apariencia natural y confianza renovada.</p>
             </div>
+            <div class="service-card">
+                <div class="icon">🏥</div>
+                <h3>Odontología General</h3>
+                <p>Cuidado integral para prevenir y diagnosticar problemas bucales.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🔬</div>
+                <h3>Endodoncia</h3>
+                <p>Tratamiento esencial para conservar dientes afectados por infección.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo">
+        <div class="promo-box">
+            <h3>OFERTA ESPECIAL</h3>
+            <p>10% de descuento en Implantes Dentales</p>
+            <span>Reemplazo definitivo con apariencia y función natural.</span>
         </div>
     </section>
 
     <a href="https://wa.me/573000000000" class="whatsapp-btn" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat">
+        <span>¿En qué podemos ayudarte?</span>
     </a>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
